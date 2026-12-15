@@ -1,0 +1,39 @@
+{
+  "name": "Blender for iPad (-=S=- renamed)",
+  "identifier": "io.github.totalitarian.blender-ipa",
+  "sourceURL": "https://raw.githubusercontent.com/totalitarian/blender-ipa/main/source.json",
+  "subtitle": "Unofficial mirror of arshlevon/-S- with an install-safe app name.",
+  "apps": [
+    {
+      "name": "Blender",
+      "bundleIdentifier": "com.y5n465vuqg.blender",
+      "developerName": "arshlevon (unofficial mirror)",
+      "subtitle": "Blender 5.3 for iPad",
+      "localizedDescription": "Unofficial mirror of the -=S=- Blender port (github.com/arshlevon/-S-). Only change: the app's display name is 'Blender', because '=' in the name breaks FlareStore's install link.",
+      "iconURL": "https://raw.githubusercontent.com/totalitarian/blender-ipa/main/icon.png",
+      "tintColor": "#E87D0D",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "5.3.0",
+          "buildVersion": "6",
+          "date": "2026-12-15T08:02:44Z",
+          "localizedDescription": "Upstream arshlevon/-S- beta-1.04, renamed to Blender.",
+          "downloadURL": "https://github.com/totalitarian/blender-ipa/releases/download/beta-1.04-b236ab99/Blender-beta-1.04.ipa",
+          "size": 260095113,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "5.3.0",
+      "downloadURL": "https://github.com/totalitarian/blender-ipa/releases/download/beta-1.04-b236ab99/Blender-beta-1.04.ipa",
+      "size": 260095113,
+      "versionDate": "2026-12-15T08:02:44Z",
+      "versionDescription": "Upstream arshlevon/-S- beta-1.04, renamed to Blender."
+    }
+  ],
+  "news": []
+}
